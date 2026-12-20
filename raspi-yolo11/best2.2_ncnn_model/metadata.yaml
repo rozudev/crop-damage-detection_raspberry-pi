@@ -1,0 +1,22 @@
+description: Ultralytics YOLO11n model trained on /kaggle/working/2nd-prototype-efsb-eggplant-detection-3/data.yaml
+author: Ultralytics
+date: "2026-11-08T09:20:15.181757+08:00"
+version: "8.4.204"
+license: AGPL-3.0 License (https://ultralytics.com/license)
+docs: https://docs.ultralytics.com
+stride: 32
+task: detect
+head: Detect
+batch: 1
+imgsz:
+- 640
+- 640
+names:
+  0: Fruit borer
+  1: Fruit rot
+  2: Healthy Eggplant
+args:
+  batch: 1
+  quantize: null
+channels: 3
+end2end: false
