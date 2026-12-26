@@ -29,6 +29,8 @@ The repository contains the trained model, Python implementation, deployment req
 | Cooling | Raspberry Pi Active Cooler |
 | Enclosure | Raspberry Pi 5 3D-printed case |
 | Cables | Raspberry Pi CSI and DSI flat cables |
+| Power supply | Raspberry Pi 27W USB-C Power Supply or Custom LifePo4 battery pack |
+
 
 ## Software Requirements
 
@@ -48,10 +50,8 @@ crop-damage-detection_raspberry-pi/
 ├── raspi-yolo11/
 │   ├── best2.2_ncnn_model/
 │   ├── final_ncnn_model/
-│   ├── yolo11n_ncnn_model/
 │   │
 │   ├── prototype.py
-│   ├── detect_test.py
 │   ├── final-system.py
 │   └── requirements.txt
 │
@@ -111,18 +111,6 @@ Make sure the required system-level dependencies and camera interfaces are confi
 
 ## Running the Detection System
 
-### Custom-Trained YOLO11n Model
-
-The primary prototype uses the custom-trained YOLO11n model exported to NCNN format.
-
-Run:
-
-```bash
-python3 prototype.py
-```
-
-Ensure that the `best2.2_ncnn_model` directory is available at the model path specified in the Python implementation.
-
 
 ### Final System
 
@@ -136,6 +124,19 @@ python3 final-system.py
 
 
 Ensure that the `final_ncnn_model` directory is available at the model path specified in the Python implementation.
+
+
+### Custom-Trained YOLO11n Model
+
+The primary prototype uses the custom-trained YOLO11n model exported to NCNN format.
+
+Run:
+
+```bash
+python3 prototype.py
+```
+
+Ensure that the `best2.2_ncnn_model` directory is available at the model path specified in the Python implementation.
 
 ## Model Information
 
