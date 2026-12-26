@@ -10,6 +10,8 @@ The system uses NCNN for optimized model inference, OpenCV for image processing,
 
 The repository contains the trained model, Python implementation, deployment requirements, and hardware documentation.
 
+![image alt](https://github.com/rozudev/crop-damage-detection_raspberry-pi/blob/main/system%20architecture/vPUTFgqC.jpg?raw=true)
+
 ## Features
 
 - Custom-trained YOLO11n model for eggplant crop damage detection.
