@@ -148,13 +148,41 @@ The NCNN model files must remain together in their respective model directory, a
 
 The repository also contains a pretrained YOLO11n export for initial inference testing and additional model exports associated with development.
 
-## Hardware Architecture
 
-The deployment setup consists of a Raspberry Pi 5 connected to a USB webcam and a 5-inch touchscreen display.
+## System Architecture
 
-The Raspberry Pi handles image acquisition, image processing, and NCNN model inference.
+The Eggplant Crop Damage Detection System is an integrated hardware–software prototype designed to assist in the visual inspection of eggplant (*Solanum melongena*) fruits.
 
-Refer to the hardware documentation in the `system architecture` directory for the physical setup and component arrangement.
+The system follows an **Input–Processing–Output (IPO)** architecture:
+
+1. **Input:** A PK-940HA Full HD 1080p autofocus webcam captures images of eggplant fruits.
+2. **Processing:** A Raspberry Pi 5 (4 GB RAM) runs the Python application, OpenCV, and the trained YOLO11n model to perform local object detection.
+3. **Output:** A 5-inch touchscreen displays the detected fruit conditions through bounding boxes, predicted class labels, and confidence scores.
+
+The system identifies three classes:
+- Healthy eggplant
+- Fruit borer
+- Fruit rot
+
+### Hardware Components
+
+- **Raspberry Pi 5 (4 GB RAM):** Main processing unit for running the detection application and YOLO11n model.
+- **PK-940HA Webcam:** Captures images of eggplant fruits.
+- **5-inch Touchscreen:** Displays detection results and provides the visual interface.
+- **Portable Power System:** LiFePO4 battery-based power supply for portable operation.
+- **Cooling System and Enclosure:** Supports heat management and protects the internal hardware.
+- **MicroSD Card:** Stores the operating system, application files, dependencies, and trained model.
+
+### Software Architecture
+
+The prototype uses Python, OpenCV, and YOLO11n for image acquisition, processing, and object detection.
+
+**Model development workflow:**
+- **Roboflow:** Dataset organization, annotation, and augmentation.
+- **Kaggle:** YOLO11n model training and evaluation.
+- **Raspberry Pi 5:** Local model deployment and real-time inference.
+
+The trained model is stored directly on the Raspberry Pi 5. Therefore, Roboflow and Kaggle are not required during normal system operation.
 
 ## Troubleshooting
 
