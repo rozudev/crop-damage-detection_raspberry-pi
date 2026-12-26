@@ -40,6 +40,7 @@ The repository contains the trained model, Python implementation, deployment req
 - Python 3
 - NCNN
 - OpenCV
+- Vim
 - Required Python packages listed in `requirements.txt`
 
 Additional system-level dependencies may be required depending on your Raspberry Pi OS installation and camera configuration.
@@ -128,7 +129,7 @@ python3 final-system.py
 Ensure that the `final_ncnn_model` directory is available at the model path specified in the Python implementation.
 
 
-### Custom-Trained YOLO11n Model
+### Prototype
 
 The primary prototype uses the custom-trained YOLO11n model exported to NCNN format.
 
